@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|c:\\computador\\faculdade\\2025\\quarto trimestre\\programa\u00E7\u00E3o iii\\revisao\\teste_revisao\\teste_revisao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|solutionrelative:teste_revisao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|c:\\computador\\faculdade\\2025\\quarto trimestre\\programa\u00E7\u00E3o iii\\revisao\\teste_revisao\\teste_revisao\\contexto\\contextobancodados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|solutionrelative:teste_revisao\\contexto\\contextobancodados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|c:\\computador\\faculdade\\2025\\quarto trimestre\\programa\u00E7\u00E3o iii\\revisao\\teste_revisao\\teste_revisao\\mapeamento\\clientemapeamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|solutionrelative:teste_revisao\\mapeamento\\clientemapeamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|c:\\computador\\faculdade\\2025\\quarto trimestre\\programa\u00E7\u00E3o iii\\revisao\\teste_revisao\\teste_revisao\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B8FFC6-4EFB-47A5-B5DB-CF6E53CFC6DA}|teste_revisao\\teste_revisao.csproj|solutionrelative:teste_revisao\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Program.cs",
+              "RelativeDocumentMoniker": "teste_revisao\\Program.cs",
+              "ToolTip": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Program.cs",
+              "RelativeToolTip": "teste_revisao\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:52:44.032Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContextoBancoDados.cs",
+              "DocumentMoniker": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Contexto\\ContextoBancoDados.cs",
+              "RelativeDocumentMoniker": "teste_revisao\\Contexto\\ContextoBancoDados.cs",
+              "ToolTip": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Contexto\\ContextoBancoDados.cs",
+              "RelativeToolTip": "teste_revisao\\Contexto\\ContextoBancoDados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:24:40.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteMapeamento.cs",
+              "DocumentMoniker": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Mapeamento\\ClienteMapeamento.cs",
+              "RelativeDocumentMoniker": "teste_revisao\\Mapeamento\\ClienteMapeamento.cs",
+              "ToolTip": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Mapeamento\\ClienteMapeamento.cs",
+              "RelativeToolTip": "teste_revisao\\Mapeamento\\ClienteMapeamento.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:05:58.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "teste_revisao\\Entidades\\Cliente.cs",
+              "ToolTip": "C:\\computador\\FACULDADE\\2025\\QUARTO TRIMESTRE\\PROGRAMA\u00C7\u00C3O III\\revisao\\teste_revisao\\teste_revisao\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "teste_revisao\\Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:57:22.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
